@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.keixjz.kontakei",
+        "sha256_cert_fingerprints": ["2A:90:16:8B:6E:79:25:6C:35:39:FD:B9:DF:9F:6D:40:FA:A6:78:62:2E:42:13:77:88:F9:DC:71:6D:81:93:83"]
+      }
+    }]
